@@ -1,5 +1,5 @@
 // Macht die Seite als App installierbar und ohne Internet nutzbar.
-const C = 'rauhnaechte-v2';
+const C = 'rauhnaechte-v3';
 const FILES = ['./', 'manifest.webmanifest', 'laterne-192.png', 'laterne-512.png', 'laterne-180.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(
