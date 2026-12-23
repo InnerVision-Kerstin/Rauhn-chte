@@ -10,8 +10,8 @@
   "background_color": "#fff6f9",
   "theme_color": "#a8336a",
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {"src": "laterne-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "laterne-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "laterne-rund-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ]
 }
